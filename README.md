@@ -26,17 +26,17 @@ python-curso-em-video/
 ├── README.md
 │
 ├── mundo-1/
-│   ├── aula-06/
-│   ├── aula-07/
-│   ├── aula-08/
+│   ├── ex-06/
+│   ├── ex-07/
+│   ├── ex-08/
 │   └── ...
 │
 ├── mundo-2/
-│   ├── aula-11/
+│   ├── ex-11/
 │   └── ...
 │
 └── mundo-3/
-    ├── aula-20/
+    ├── ex-20/
     └── ...
 ```
 
